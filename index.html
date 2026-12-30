@@ -3,65 +3,94 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Conor Donohue | Senior kdb+/q Engineer</title>
+    <title>Conor Donohue | Senior kdb+/q Consultant</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
     <style>
         body { font-family: 'Inter', sans-serif; }
     </style>
 </head>
-<body class="bg-slate-50 text-slate-900">
+<body class="bg-gray-50 text-gray-900">
 
-    <div class="max-w-4xl mx-auto px-6 py-12">
-        <!-- Header -->
-        <header class="text-center mb-16">
-            <h1 class="text-5xl font-bold text-slate-900 mb-4">Conor Donohue</h1>
-            <p class="text-xl text-slate-600 mb-8">Senior kdb+/q Engineer</p>
-            <div class="flex justify-center gap-4">
-                <a href="mailto:conordonohue@gmail.com" class="bg-slate-900 text-white px-6 py-2 rounded-full hover:bg-slate-700 transition">Email</a>
-                <a href="https://www.linkedin.com/in/conor-donohue-82a93685/" class="bg-white border border-slate-300 text-slate-700 px-6 py-2 rounded-full hover:bg-slate-100 transition">LinkedIn</a>
-                <a href="https://github.com/DunnyDon" class="bg-white border border-slate-300 text-slate-700 px-6 py-2 rounded-full hover:bg-slate-100 transition">GitHub</a>
-                <a href="files/Conor_Donohue_CV.pdf" class="bg-blue-600 text-white px-6 py-2 rounded-full hover:bg-blue-700 transition">Download CV</a>
-            </div>
-        </header>
+    <!-- Navigation -->
+    <nav class="max-w-5xl mx-auto px-6 py-6 flex justify-between items-center">
+        <a href="#" class="text-xl font-bold">Conor Donohue</a>
+        <div class="space-x-6 text-sm font-medium text-gray-600">
+            <a href="#about" class="hover:text-blue-600">About</a>
+            <a href="#experience" class="hover:text-blue-600">Experience</a>
+            <a href="#projects" class="hover:text-blue-600">Projects</a>
+            <a href="#services" class="hover:text-blue-600">Services</a>
+        </div>
+    </nav>
 
-        <!-- Summary -->
-        <section class="mb-16">
-            <h2 class="text-2xl font-semibold text-slate-900 mb-6">Summary</h2>
-            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
-                <p class="text-lg text-slate-600">Senior kdb+/q engineer with 9+ years’ experience building and optimising time-series analytics, market data pipelines, and post-trade systems in regulated financial environments. Strong focus on performance, scalability, and correctness.</p>
-            </div>
-        </section>
+    <!-- Hero -->
+    <header class="max-w-5xl mx-auto px-6 py-16 text-center">
+        <h1 class="text-6xl font-bold mb-6">Senior kdb+/q Consultant</h1>
+        <p class="text-xl text-gray-600 mb-10 max-w-2xl mx-auto">Building performant time-series analytics, market data pipelines, and scalable financial infrastructure.</p>
+        <div class="flex justify-center gap-4">
+            <a href="mailto:conordonohue@gmail.com" class="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition">Hire Me</a>
+            <a href="files/Conor_Donohue_CV.pdf" class="bg-white border border-gray-300 text-gray-700 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition">Download CV</a>
+        </div>
+    </header>
 
+    <!-- Experience & Projects (Grid) -->
+    <main class="max-w-5xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-2 gap-12">
+        
         <!-- Experience -->
-        <section class="mb-16">
-            <h2 class="text-2xl font-semibold text-slate-900 mb-6">Experience</h2>
-            <div class="space-y-6">
-                <!-- Example card - would replicate for all -->
-                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
-                    <h3 class="text-xl font-bold text-slate-900">Data Intellect - Senior kdb+ Engineer</h3>
-                    <span class="text-blue-600 font-medium text-sm">September 2026 – Present</span>
-                    <ul class="mt-4 space-y-2 text-slate-600 list-disc list-inside">
-                        <li>kdb+ hardware and storage optimisation (benchmarking NFS, HDD, NVMe, S3).</li>
-                        <li>Solace feedhandler for kdb Insights with zero-data-loss guarantees.</li>
-                    </ul>
+        <section id="experience">
+            <h2 class="text-2xl font-bold mb-8">Professional Experience</h2>
+            <div class="space-y-8">
+                <div class="bg-white p-6 rounded-xl border border-gray-100 shadow-sm">
+                    <h3 class="font-bold">Senior kdb+ Engineer, Data Intellect</h3>
+                    <p class="text-sm text-blue-600 mb-2">2026 – Present</p>
+                    <p class="text-sm text-gray-600">Hardware optimisation and Solace feedhandler development for kdb Insights.</p>
                 </div>
-                <!-- ... -->
+                <div class="bg-white p-6 rounded-xl border border-gray-100 shadow-sm">
+                    <h3 class="font-bold">Technical Manager, CC&L</h3>
+                    <p class="text-sm text-blue-600 mb-2">2024 – 2026</p>
+                    <p class="text-sm text-gray-600">Optimised analytics framework and led accounting system migration.</p>
+                </div>
             </div>
         </section>
 
-        <!-- Skills -->
-        <section>
-            <h2 class="text-2xl font-semibold text-slate-900 mb-6">Key Skills</h2>
-            <div class="flex flex-wrap gap-3">
-                <span class="bg-blue-50 text-blue-700 px-4 py-2 rounded-lg font-medium">kdb+/q</span>
-                <span class="bg-blue-50 text-blue-700 px-4 py-2 rounded-lg font-medium">Python</span>
-                <span class="bg-blue-50 text-blue-700 px-4 py-2 rounded-lg font-medium">AWS</span>
-                <span class="bg-blue-50 text-blue-700 px-4 py-2 rounded-lg font-medium">Azure</span>
-                <span class="bg-blue-50 text-blue-700 px-4 py-2 rounded-lg font-medium">Power BI</span>
-                <span class="bg-blue-50 text-blue-700 px-4 py-2 rounded-lg font-medium">ClickHouse</span>
+        <!-- Projects -->
+        <section id="projects">
+            <h2 class="text-2xl font-bold mb-8">Key Projects</h2>
+            <div class="space-y-6">
+                <div class="bg-white p-6 rounded-xl border border-gray-100 shadow-sm">
+                    <h3 class="font-bold">kdb+ Tickerplant Setup</h3>
+                    <p class="text-sm text-gray-600 mb-3">Custom .u functionality with real-time aggregation engine and HTML web interface.</p>
+                    <a href="https://github.com/DunnyDon/tpSetup" class="text-blue-600 text-sm font-semibold">View Repo →</a>
+                </div>
+                <div class="bg-white p-6 rounded-xl border border-gray-100 shadow-sm">
+                    <h3 class="font-bold">Predicting Stock Prices</h3>
+                    <p class="text-sm text-gray-600 mb-3">Machine Learning project leveraging embedPy to integrate Python ML into kdb+.</p>
+                    <a href="https://github.com/DunnyDon/EmbedPyMLExample" class="text-blue-600 text-sm font-semibold">View Repo →</a>
+                </div>
             </div>
         </section>
-    </div>
+    </main>
+
+    <!-- Services -->
+    <section id="services" class="bg-gray-100 py-16">
+        <div class="max-w-5xl mx-auto px-6">
+            <h2 class="text-2xl font-bold mb-10 text-center">Consulting Services</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-sm text-center">
+                    <h3 class="font-bold mb-3">kdb+ Training</h3>
+                    <p class="text-sm text-gray-600">In-person and virtual workshops globally.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm text-center">
+                    <h3 class="font-bold mb-3">Proof of Concepts</h3>
+                    <p class="text-sm text-gray-600">Evaluating new tech integration and rapid delivery.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm text-center">
+                    <h3 class="font-bold mb-3">Strategic Consultancy</h3>
+                    <p class="text-sm text-gray-600">Short-term expert project support.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
 </body>
 </html>
