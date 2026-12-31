@@ -1,96 +1,373 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Conor Donohue | Senior kdb+/q Consultant</title>
+    <title>Conor Donohue | Senior kdb+/q & Time-Series Analytics Consultant</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <style>
-        body { font-family: 'Inter', sans-serif; }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ["Inter", "sans-serif"],
+                        mono: ["JetBrains Mono", "monospace"],
+                    }
+                }
+            }
+        }
+    </script>
 </head>
-<body class="bg-gray-50 text-gray-900">
+<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-sky-500 selection:text-white">
 
     <!-- Navigation -->
-    <nav class="max-w-5xl mx-auto px-6 py-6 flex justify-between items-center">
-        <a href="#" class="text-xl font-bold">Conor Donohue</a>
-        <div class="space-x-6 text-sm font-medium text-gray-600">
-            <a href="#about" class="hover:text-blue-600">About</a>
-            <a href="#experience" class="hover:text-blue-600">Experience</a>
-            <a href="#projects" class="hover:text-blue-600">Projects</a>
-            <a href="#services" class="hover:text-blue-600">Services</a>
+    <nav class="sticky top-0 z-50 backdrop-blur-md bg-slate-950/80 border-b border-slate-800/80">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex justify-between items-center">
+            <a href="#" class="text-lg font-bold tracking-tight text-white flex items-center gap-2">
+                <span class="inline-block w-2.5 h-2.5 rounded-full bg-sky-400 animate-pulse"></span>
+                Conor Donohue
+            </a>
+            <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-300">
+                <a href="#services" class="hover:text-sky-400 transition-colors">Services</a>
+                <a href="#experience" class="hover:text-sky-400 transition-colors">Experience</a>
+                <a href="#projects" class="hover:text-sky-400 transition-colors">Projects & Research</a>
+                <a href="#certifications" class="hover:text-sky-400 transition-colors">Certifications</a>
+                <a href="#contact" class="bg-sky-500 text-white px-4 py-2 rounded-lg hover:bg-sky-400 transition-colors">Get In Touch</a>
+            </div>
         </div>
     </nav>
 
     <!-- Hero -->
-    <header class="max-w-5xl mx-auto px-6 py-16 text-center">
-        <h1 class="text-6xl font-bold mb-6">Senior kdb+/q Consultant</h1>
-        <p class="text-xl text-gray-600 mb-10 max-w-2xl mx-auto">Building performant time-series analytics, market data pipelines, and scalable financial infrastructure.</p>
-        <div class="flex justify-center gap-4">
-            <a href="mailto:conordonohue@gmail.com" class="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition">Hire Me</a>
-            <a href="files/Conor_Donohue_CV.pdf" class="bg-white border border-gray-300 text-gray-700 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition">Download CV</a>
+    <header class="relative overflow-hidden py-24 border-b border-slate-800/60 bg-gradient-to-b from-slate-900 to-slate-950">
+        <div class="max-w-6xl mx-auto px-6 relative z-10">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-950/80 border border-sky-500/30 text-sky-300 text-xs font-mono font-medium mb-8">
+                <span>📍 Galway, Ireland</span>
+                <span class="text-slate-600">•</span>
+                <span>Available for Global Contracting & Consulting</span>
+            </div>
+            <h1 class="text-5xl md:text-7xl font-extrabold text-white tracking-tight leading-none mb-6">
+                Senior <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 via-teal-300 to-indigo-400">kdb+/q</span> & Time-Series Consultant
+            </h1>
+            <p class="text-lg md:text-xl text-slate-300 max-w-3xl font-normal leading-relaxed mb-10">
+                9+ years optimizing high-throughput time-series analytics, real-time market data pipelines, and post-trade architecture for Tier-1 investment banks, hedge funds, and market regulators across North America, Europe, and Asia-Pacific.
+            </p>
+            <div class="flex flex-wrap gap-4 items-center">
+                <a href="#contact" class="bg-sky-500 hover:bg-sky-400 text-white px-7 py-3.5 rounded-xl font-semibold transition-all shadow-lg shadow-sky-500/25 flex items-center gap-2">
+                    Inquire for Consulting
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                </a>
+                <a href="files/Conor_Donohue_CV.pdf" download class="bg-slate-800/80 hover:bg-slate-800 text-slate-200 border border-slate-700 px-7 py-3.5 rounded-xl font-semibold transition-all flex items-center gap-2">
+                    <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                    Download CV (PDF)
+                </a>
+            </div>
         </div>
     </header>
 
-    <!-- Experience & Projects (Grid) -->
-    <main class="max-w-5xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-2 gap-12">
-        
-        <!-- Experience -->
-        <section id="experience">
-            <h2 class="text-2xl font-bold mb-8">Professional Experience</h2>
-            <div class="space-y-8">
-                <div class="bg-white p-6 rounded-xl border border-gray-100 shadow-sm">
-                    <h3 class="font-bold">Senior kdb+ Engineer, Data Intellect</h3>
-                    <p class="text-sm text-blue-600 mb-2">2026 – Present</p>
-                    <p class="text-sm text-gray-600">Hardware optimisation and Solace feedhandler development for kdb Insights.</p>
-                </div>
-                <div class="bg-white p-6 rounded-xl border border-gray-100 shadow-sm">
-                    <h3 class="font-bold">Technical Manager, CC&L</h3>
-                    <p class="text-sm text-blue-600 mb-2">2024 – 2026</p>
-                    <p class="text-sm text-gray-600">Optimised analytics framework and led accounting system migration.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Projects -->
-        <section id="projects">
-            <h2 class="text-2xl font-bold mb-8">Key Projects</h2>
-            <div class="space-y-6">
-                <div class="bg-white p-6 rounded-xl border border-gray-100 shadow-sm">
-                    <h3 class="font-bold">kdb+ Tickerplant Setup</h3>
-                    <p class="text-sm text-gray-600 mb-3">Custom .u functionality with real-time aggregation engine and HTML web interface.</p>
-                    <a href="https://github.com/DunnyDon/tpSetup" class="text-blue-600 text-sm font-semibold">View Repo →</a>
-                </div>
-                <div class="bg-white p-6 rounded-xl border border-gray-100 shadow-sm">
-                    <h3 class="font-bold">Predicting Stock Prices</h3>
-                    <p class="text-sm text-gray-600 mb-3">Machine Learning project leveraging embedPy to integrate Python ML into kdb+.</p>
-                    <a href="https://github.com/DunnyDon/EmbedPyMLExample" class="text-blue-600 text-sm font-semibold">View Repo →</a>
-                </div>
-            </div>
-        </section>
-    </main>
-
     <!-- Services -->
-    <section id="services" class="bg-gray-100 py-16">
-        <div class="max-w-5xl mx-auto px-6">
-            <h2 class="text-2xl font-bold mb-10 text-center">Consulting Services</h2>
+    <section id="services" class="py-20 border-b border-slate-800/60">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-xs font-mono font-semibold tracking-widest text-sky-400 uppercase mb-3">Capabilities</h2>
+                <h3 class="text-3xl md:text-4xl font-bold text-white">Consulting Services</h3>
+            </div>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div class="bg-white p-8 rounded-xl shadow-sm text-center">
-                    <h3 class="font-bold mb-3">kdb+ Training</h3>
-                    <p class="text-sm text-gray-600">In-person and virtual workshops globally.</p>
+                <div class="bg-slate-900/60 border border-slate-800 p-8 rounded-2xl hover:border-sky-500/40 transition-all">
+                    <div class="w-12 h-12 bg-sky-500/10 border border-sky-500/20 rounded-xl flex items-center justify-center text-sky-400 mb-6 font-mono text-xl font-bold">01</div>
+                    <h4 class="text-xl font-bold text-white mb-3">Platform & Storage Benchmark / POC</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Evaluating storage tiers (NVMe, S3, NFS), hardware architectures, and novel array database functionality (kdb+ sub-partitioning, ClickHouse, l/L Labs) to maximize query performance and cut cloud compute costs.
+                    </p>
                 </div>
-                <div class="bg-white p-8 rounded-xl shadow-sm text-center">
-                    <h3 class="font-bold mb-3">Proof of Concepts</h3>
-                    <p class="text-sm text-gray-600">Evaluating new tech integration and rapid delivery.</p>
+                <div class="bg-slate-900/60 border border-slate-800 p-8 rounded-2xl hover:border-sky-500/40 transition-all">
+                    <div class="w-12 h-12 bg-sky-500/10 border border-sky-500/20 rounded-xl flex items-center justify-center text-sky-400 mb-6 font-mono text-xl font-bold">02</div>
+                    <h4 class="text-xl font-bold text-white mb-3">Feedhandlers & Zero-Data-Loss Ingestion</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Designing reliable transport layers, Solace/Kafka feedhandlers for kdb Insights, and tick architecture (TP, RDB, HDB, CEP) with fault tolerance and zero data loss under extreme market throughput.
+                    </p>
                 </div>
-                <div class="bg-white p-8 rounded-xl shadow-sm text-center">
-                    <h3 class="font-bold mb-3">Strategic Consultancy</h3>
-                    <p class="text-sm text-gray-600">Short-term expert project support.</p>
+                <div class="bg-slate-900/60 border border-slate-800 p-8 rounded-2xl hover:border-sky-500/40 transition-all">
+                    <div class="w-12 h-12 bg-sky-500/10 border border-sky-500/20 rounded-xl flex items-center justify-center text-sky-400 mb-6 font-mono text-xl font-bold">03</div>
+                    <h4 class="text-xl font-bold text-white mb-3">Post-Trade Analytics & Migrations</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Optimizing post-trade analytics platforms, async query dispatch gateways, firm-wide ledger migrations (Arcesium), and cloud analytics integration (Microsoft Fabric, Coiled, Dask, Power BI).
+                    </p>
                 </div>
             </div>
         </div>
     </section>
+
+    <!-- Experience -->
+    <section id="experience" class="py-20 border-b border-slate-800/60">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
+                <div>
+                    <h2 class="text-xs font-mono font-semibold tracking-widest text-sky-400 uppercase mb-3">Track Record</h2>
+                    <h3 class="text-3xl md:text-4xl font-bold text-white">Full Professional Experience</h3>
+                </div>
+                <p class="text-slate-400 text-sm mt-2 md:mt-0 font-mono">9+ Years • 8 Enterprise Roles</p>
+            </div>
+
+            <div class="space-y-6">
+                <!-- Role 1 -->
+                <div class="bg-slate-900/80 border border-slate-800/90 rounded-2xl p-8 hover:border-slate-700 transition-all">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-4">
+                        <div>
+                            <h4 class="text-xl font-bold text-white">Senior kdb+ Engineer</h4>
+                            <p class="text-sky-400 font-medium">Data Intellect</p>
+                        </div>
+                        <span class="text-xs font-mono bg-slate-800 text-slate-300 px-3 py-1 rounded-full w-fit">Sep 2026 – Present</span>
+                    </div>
+                    <ul class="space-y-2 text-slate-300 text-sm list-disc list-inside">
+                        <li><strong class="text-white">Tier 1 UK Bank:</strong> Benchmarked kdb+ performance across NFS, HDD, NVMe, and S3 storage for streaming writes and cold/warm reads. Evaluated unreleased kdb+ sub-partitioning functionality.</li>
+                        <li><strong class="text-white">Global Spanish Bank:</strong> Built a standalone kdb+/q feedhandler taking market data from Solace queues into kdb Insights via KX Reliable Transport with exactly-once delivery and zero data loss.</li>
+                        <li><strong class="text-white">DI Research:</strong> Published "Encoding in l" on the Data Intellect blog, benchmarking how l's automatic encoding reduces memory/storage (5M row trade table reduced to 37% of raw size).</li>
+                    </ul>
+                </div>
+
+                <!-- Role 2 -->
+                <div class="bg-slate-900/80 border border-slate-800/90 rounded-2xl p-8 hover:border-slate-700 transition-all">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-4">
+                        <div>
+                            <h4 class="text-xl font-bold text-white">Technical Manager</h4>
+                            <p class="text-sky-400 font-medium">Connor, Clark & Lunn Financial Group (CC&L)</p>
+                        </div>
+                        <span class="text-xs font-mono bg-slate-800 text-slate-300 px-3 py-1 rounded-full w-fit">Jan 2024 – Jul 2026</span>
+                    </div>
+                    <ul class="space-y-2 text-slate-300 text-sm list-disc list-inside">
+                        <li>Optimized post-trade analytics framework to run 6× more jobs on the same hardware within SLAs.</li>
+                        <li>Hands-on owner of kdb+ analytics platform for 100+ users across all affiliate sales teams and asset classes.</li>
+                        <li>Implemented async job execution in q using gateway-based dispatch, reducing end-to-end runtime by ~20%.</li>
+                        <li>Tech lead for firm-wide accounting system migration to Arcesium across every CC&L system and dataset. Voting member of Technical Review Board.</li>
+                    </ul>
+                </div>
+
+                <!-- Role 3 -->
+                <div class="bg-slate-900/80 border border-slate-800/90 rounded-2xl p-8 hover:border-slate-700 transition-all">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-4">
+                        <div>
+                            <h4 class="text-xl font-bold text-white">Senior System Analyst</h4>
+                            <p class="text-sky-400 font-medium">Connor, Clark & Lunn Financial Group (CC&L)</p>
+                        </div>
+                        <span class="text-xs font-mono bg-slate-800 text-slate-300 px-3 py-1 rounded-full w-fit">Jan 2023 – Dec 2023</span>
+                    </div>
+                    <ul class="space-y-2 text-slate-300 text-sm list-disc list-inside">
+                        <li>Lead developer for VIA, an audited self-service Power BI tool for front-office users and quant researchers.</li>
+                        <li>Designed Parquet exports of ~15 kdb+ tables into Microsoft Fabric lakehouse (medallion architecture).</li>
+                        <li>Decommissioned legacy Excel reporting templates, reducing manual Jira requests by 33%.</li>
+                    </ul>
+                </div>
+
+                <!-- Role 4 -->
+                <div class="bg-slate-900/80 border border-slate-800/90 rounded-2xl p-8 hover:border-slate-700 transition-all">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-4">
+                        <div>
+                            <h4 class="text-xl font-bold text-white">System Analyst</h4>
+                            <p class="text-sky-400 font-medium">Connor, Clark & Lunn Financial Group (CC&L)</p>
+                        </div>
+                        <span class="text-xs font-mono bg-slate-800 text-slate-300 px-3 py-1 rounded-full w-fit">Oct 2021 – Dec 2022</span>
+                    </div>
+                    <ul class="space-y-2 text-slate-300 text-sm list-disc list-inside">
+                        <li>Coordinated and led company-wide kdb+ upgrade from V3.5 to V4 across 10+ teams and 100s of processes (~15% performance gain).</li>
+                        <li>Built flexible analytics framework for Bloomberg datasets. Integrated KX Developer IDE with internal auth.</li>
+                    </ul>
+                </div>
+
+                <!-- Role 5 -->
+                <div class="bg-slate-900/80 border border-slate-800/90 rounded-2xl p-8 hover:border-slate-700 transition-all">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-4">
+                        <div>
+                            <h4 class="text-xl font-bold text-white">Lead kdb+ Developer</h4>
+                            <p class="text-sky-400 font-medium">ASIC (Australian Securities & Investments Commission)</p>
+                        </div>
+                        <span class="text-xs font-mono bg-slate-800 text-slate-300 px-3 py-1 rounded-full w-fit">May 2019 – Aug 2021</span>
+                    </div>
+                    <ul class="space-y-2 text-slate-300 text-sm list-disc list-inside">
+                        <li>Owned ~12 real-time kdb+ surveillance alerts monitoring Australian equity markets (ASX & Chi-X, ~2M trades & ~14M orders/day).</li>
+                        <li>Built backtesting framework replaying data with modified thresholds to minimize false positives. Migrated tickerplant stack to AWS.</li>
+                    </ul>
+                </div>
+
+                <!-- Role 6 -->
+                <div class="bg-slate-900/80 border border-slate-800/90 rounded-2xl p-8 hover:border-slate-700 transition-all">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-4">
+                        <div>
+                            <h4 class="text-xl font-bold text-white">Team Lead & kdb+ Developer</h4>
+                            <p class="text-sky-400 font-medium">KX / First Derivatives (New York & Client Sites)</p>
+                        </div>
+                        <span class="text-xs font-mono bg-slate-800 text-slate-300 px-3 py-1 rounded-full w-fit">Feb 2019 – May 2019</span>
+                    </div>
+                    <ul class="space-y-2 text-slate-300 text-sm list-disc list-inside">
+                        <li>Led a team of four kdb+ developers across six projects: surveillance for US exchanges (IEX, Credit Suisse, BAML), real-time HTML5 interface for BIVA (Mexican Exchange), and pharmaceutical data warehouse implementations.</li>
+                    </ul>
+                </div>
+
+                <!-- Role 7 & 8 Combined Summary -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-slate-900/80 border border-slate-800/90 rounded-2xl p-6">
+                        <h4 class="text-lg font-bold text-white">kdb+ Developer (IEX)</h4>
+                        <p class="text-xs font-mono text-sky-400 mb-2">Sep 2018 – May 2019</p>
+                        <p class="text-slate-300 text-xs leading-relaxed">Fine-tuned and rebuilt surveillance alerts for Market Quality Team; replicated kdb+ tick data flows for backtesting.</p>
+                    </div>
+                    <div class="bg-slate-900/80 border border-slate-800/90 rounded-2xl p-6">
+                        <h4 class="text-lg font-bold text-white">Lead kdb+ Developer (Pharmaceutical)</h4>
+                        <p class="text-xs font-mono text-sky-400 mb-2">Aug 2017 – Mar 2019</p>
+                        <p class="text-slate-300 text-xs leading-relaxed">Maintained enterprise kdb+ data warehouse with external vendor data, ODBC connections to Oracle/Apex, and custom analytics tools.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects & Research -->
+    <section id="projects" class="py-20 border-b border-slate-800/60">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="mb-16">
+                <h2 class="text-xs font-mono font-semibold tracking-widest text-sky-400 uppercase mb-3">Open Source & Research</h2>
+                <h3 class="text-3xl md:text-4xl font-bold text-white">Featured Technical Work</h3>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-slate-900/60 border border-slate-800 p-6 rounded-2xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-mono px-2.5 py-1 bg-sky-950 text-sky-300 rounded border border-sky-800/50">q / kdb+</span>
+                            <span class="text-slate-500 text-xs">Open Source</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-white mb-2">kdb+ Tickerplant Architecture</h4>
+                        <p class="text-slate-400 text-xs leading-relaxed mb-6">
+                            Modified .u tick setup with log replay, CEP statistical aggregation engine, dual RDBs, HTML web interface, and Java/Python feedhandlers.
+                        </p>
+                    </div>
+                    <a href="https://github.com/DunnyDon/tpSetup" target="_blank" class="text-sky-400 text-xs font-mono font-semibold hover:underline flex items-center gap-1">
+                        github.com/DunnyDon/tpSetup →
+                    </a>
+                </div>
+
+                <div class="bg-slate-900/60 border border-slate-800 p-6 rounded-2xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-mono px-2.5 py-1 bg-teal-950 text-teal-300 rounded border border-teal-800/50">embedPy / ML</span>
+                            <span class="text-slate-500 text-xs">Open Source</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-white mb-2">Stock Price Prediction in kdb+</h4>
+                        <p class="text-slate-400 text-xs leading-relaxed mb-6">
+                            Leveraging embedPy to call Python machine learning libraries inside a kdb+ session for linear regression forecasting and ggplot visualization.
+                        </p>
+                    </div>
+                    <a href="https://github.com/DunnyDon/EmbedPyMLExample" target="_blank" class="text-sky-400 text-xs font-mono font-semibold hover:underline flex items-center gap-1">
+                        github.com/DunnyDon/EmbedPyMLExample →
+                    </a>
+                </div>
+
+                <div class="bg-slate-900/60 border border-slate-800 p-6 rounded-2xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-mono px-2.5 py-1 bg-indigo-950 text-indigo-300 rounded border border-indigo-800/50">Python / Orchestration</span>
+                            <span class="text-slate-500 text-xs">Active Project</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-white mb-2">Finance Tech Stack Framework</h4>
+                        <p class="text-slate-400 text-xs leading-relaxed mb-6">
+                            Financial market data pipeline utilizing Prefect, Dask parallel compute, and LangChain for automated analytics workflows.
+                        </p>
+                    </div>
+                    <a href="https://github.com/DunnyDon/financeTechStack" target="_blank" class="text-sky-400 text-xs font-mono font-semibold hover:underline flex items-center gap-1">
+                        github.com/DunnyDon/financeTechStack →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications & Education -->
+    <section id="certifications" class="py-20 border-b border-slate-800/60">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="text-xs font-mono font-semibold tracking-widest text-sky-400 uppercase mb-3">Accreditations</h2>
+                    <h3 class="text-2xl font-bold text-white mb-6">Certifications</h3>
+                    <div class="space-y-4">
+                        <div class="bg-slate-900/60 border border-slate-800 p-6 rounded-2xl flex items-center justify-between">
+                            <div>
+                                <h4 class="text-white font-bold">ClickHouse Certified Developer</h4>
+                                <p class="text-slate-400 text-xs">ClickHouse Database Professional & Developer</p>
+                            </div>
+                            <span class="text-xs font-mono bg-sky-950 text-sky-300 px-3 py-1 rounded border border-sky-800/50">Dec 2026</span>
+                        </div>
+                        <div class="bg-slate-900/60 border border-slate-800 p-6 rounded-2xl flex items-center justify-between">
+                            <div>
+                                <h4 class="text-white font-bold">Machine Learning Nanodegree</h4>
+                                <p class="text-slate-400 text-xs">Udacity</p>
+                            </div>
+                            <span class="text-xs font-mono bg-slate-800 text-slate-300 px-3 py-1 rounded">2019</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h2 class="text-xs font-mono font-semibold tracking-widest text-sky-400 uppercase mb-3">Academic</h2>
+                    <h3 class="text-2xl font-bold text-white mb-6">Education</h3>
+                    <div class="bg-slate-900/60 border border-slate-800 p-6 rounded-2xl">
+                        <h4 class="text-white font-bold text-lg">B.Eng (First Class Honours)</h4>
+                        <p class="text-sky-400 text-sm font-medium mb-2">Electronic & Computer Engineering</p>
+                        <p class="text-slate-400 text-xs mb-3">National University of Ireland, Galway (2013 – 2017)</p>
+                        <p class="text-slate-400 text-xs leading-relaxed">
+                            Comprehensive study covering FPGAs, Circuit Design, Embedded Systems, and Object-Oriented Software Architecture.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact" class="py-20">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center max-w-xl mx-auto mb-12">
+                <h2 class="text-xs font-mono font-semibold tracking-widest text-sky-400 uppercase mb-3">Get Started</h2>
+                <h3 class="text-3xl font-bold text-white mb-4">Let's Discuss Your Project</h3>
+                <p class="text-slate-400 text-sm">
+                    Based in Galway, Ireland — available for remote consulting, architecture reviews, and high-throughput time-series contracting globally.
+                </p>
+            </div>
+
+            <form action="https://formspree.io/f/xbjnqkyv" method="POST" class="bg-slate-900/80 border border-slate-800 p-8 rounded-2xl space-y-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs font-mono text-slate-300 uppercase mb-2">Your Name</label>
+                        <input type="text" name="name" required placeholder="Jane Doe" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-4 py-3 text-slate-100 text-sm focus:outline-none focus:border-sky-500 transition-colors">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-mono text-slate-300 uppercase mb-2">Your Email</label>
+                        <input type="email" name="email" required placeholder="jane@company.com" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-4 py-3 text-slate-100 text-sm focus:outline-none focus:border-sky-500 transition-colors">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-mono text-slate-300 uppercase mb-2">Subject</label>
+                    <input type="text" name="subject" placeholder="kdb+ Optimization / Feedhandler Consulting" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-4 py-3 text-slate-100 text-sm focus:outline-none focus:border-sky-500 transition-colors">
+                </div>
+                <div>
+                    <label class="block text-xs font-mono text-slate-300 uppercase mb-2">Project Details</label>
+                    <textarea name="message" rows="5" required placeholder="Describe your architecture requirements or timeline..." class="w-full bg-slate-950 border border-slate-800 rounded-lg px-4 py-3 text-slate-100 text-sm focus:outline-none focus:border-sky-500 transition-colors"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-sky-500 hover:bg-sky-400 text-white font-semibold py-3.5 rounded-xl transition-colors shadow-lg shadow-sky-500/20">
+                    Send Message
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-slate-800/80 text-center text-slate-500 text-xs">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+            <p>© 2026 Conor Donohue. All rights reserved. Galway, Ireland.</p>
+            <div class="flex space-x-6 text-slate-400">
+                <a href="https://www.linkedin.com/in/conor-donohue-82a93685/" target="_blank" class="hover:text-sky-400 transition-colors">LinkedIn</a>
+                <a href="https://github.com/DunnyDon" target="_blank" class="hover:text-sky-400 transition-colors">GitHub</a>
+                <a href="mailto:conordonohue@gmail.com" class="hover:text-sky-400 transition-colors">Email</a>
+            </div>
+        </div>
+    </footer>
 
 </body>
 </html>
